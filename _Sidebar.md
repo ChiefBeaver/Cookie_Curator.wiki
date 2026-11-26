@@ -11,4 +11,4 @@
 * [09 – Designentscheidungen](09-Designentscheidungen)
 * [10 – Grenzen, Tests, Erweiterung](10-Grenzen-Tests-Erweiterung)
 
-[PDF herunterladen](https://github.com/ChiefBeaver/Cookie_Curator/blob/main/docs/Cookie-Curator-Dokumentation.pdf)
+[PDF herunterladen](https://github.com/ChiefBeaver/Cookie_Curator/wiki/Cookie-Curator-Dokumentation.pdf)

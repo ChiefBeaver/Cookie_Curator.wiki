@@ -7,7 +7,7 @@ Entwickler; die Bedienung für Endanwender steht im Dashboard unter *Funktionswe
 
 Stand: Version **0.7.0**, getestet mit **Firefox 140 ESR** (Mindestversion laut Manifest).
 
-Die gesamte Dokumentation gibt es auch als [PDF](https://github.com/ChiefBeaver/Cookie_Curator/blob/main/docs/Cookie-Curator-Dokumentation.pdf).
+Die gesamte Dokumentation gibt es auch als [PDF](https://github.com/ChiefBeaver/Cookie_Curator/wiki/Cookie-Curator-Dokumentation.pdf).
 
 ## Inhalt
 
@@ -19,7 +19,7 @@ Die gesamte Dokumentation gibt es auch als [PDF](https://github.com/ChiefBeaver/
 | [04 – Bereinigung und Löschen](04-Bereinigung-und-Löschen) | Auslöser, Tab-Verfolgung, Löschpfade, Prüfung, Ausweichweg, Blockieren, „Alles löschen“ |
 | [05 – Website-Daten](05-Website-Daten) | localStorage, sessionStorage, IndexedDB, Cache Storage, Service Worker, HTTP-Cache |
 | [06 – Firefox-Interna](06-Firefox-Interna) | Cookie-Speicher, OriginAttributes, Container, Partitionierung, browsingData, Skript-Welten, Grenzwerte |
-| [07 – Oberfläche](07-Oberfläche) | Popup, Dashboard, Seiten-Editor, Rendering, Tabellen, Bestätigungen, Meldungen |
+| [07 – Oberfläche](07-Oberfläche) | Popup, Dashboard, Seiten-Editor, Rendering, Tabellen, Bestätigungen, Meldungen, Sprachen |
 | [08 – Rückgängig, Archiv, Protokoll](08-Rückgängig-Archiv-Protokoll) | Konfigurations-Verlauf, Cookie-Archiv mit Autostart, Protokoll |
 | [09 – Designentscheidungen](09-Designentscheidungen) | Entscheidungen mit Alternativen und Begründung, inkl. Lehren aus Fehlern |
 | [10 – Grenzen, Tests, Erweiterung](10-Grenzen-Tests-Erweiterung) | Bekannte Grenzen, technische Schulden, Teststrategie, wie man erweitert |
