@@ -1,0 +1,1 @@
+Dieses Wiki wird automatisch aus dem Ordner [`docs/`](https://github.com/ChiefBeaver/Cookie_Curator/tree/main/docs) erzeugt. Änderungen bitte dort vornehmen – direkte Änderungen im Wiki werden beim nächsten Abgleich überschrieben.
